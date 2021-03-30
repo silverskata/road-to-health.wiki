@@ -2,4 +2,4 @@
 Här beskrivs systemets arkitektur
 
 ## Arkitektur
-![](https://github.com/silverskata/road-to-health/wiki-files/Arkitektur.png)
+![](https://github.com/silverskata/road-to-health/blob/main/wiki-files/Arkitektur.png)
